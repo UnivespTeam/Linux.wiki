@@ -28,7 +28,7 @@ começar com os comandos na próxima semana.
 
 - [Multics](https://web.mit.edu/multics-history/)
 - [GNU](https://www.gnu.org/home.pt-br.html)
-- [UNIX](https://www.bell-labs.com/var/articles/invention-unix/)
+- [UNIX](https://www.bell-labs.com/usr/dmr/www/hist.html)
 - [Linux Foundation](https://www.linuxfoundation.org/)
 - [Kernel](https://www.kernel.org/)
 - [LPI](https://www.lpi.org/pt/)
