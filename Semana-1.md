@@ -32,3 +32,4 @@ começar com os comandos na próxima semana.
 - [Linux Foundation](https://www.linuxfoundation.org/)
 - [Kernel](https://www.kernel.org/)
 - [LPI](https://www.lpi.org/pt/)
+- [Licenças](https://www.gnu.org/licenses/licenses.pt-br.html)
