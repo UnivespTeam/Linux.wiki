@@ -27,7 +27,7 @@ resolvendo a instalação do Ubuntu Server 18.04 na máquina virtual para
 começar com os comandos na próxima semana.
 
 - [Multics](https://web.mit.edu/multics-history/)
-- [GNU](https://www.gnu.org/)
+- [GNU](https://www.gnu.org/home.pt-br.html)
 - [UNIX](https://www.bell-labs.com/unix50/)
 - [Linux Foundation](https://www.linuxfoundation.org/)
 - [Kernel](https://www.kernel.org/)
