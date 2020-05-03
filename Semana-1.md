@@ -25,3 +25,10 @@ https://lcnsqr.com/curso-linux-essentials
 Enquanto a gente pesquisa e conversa sobre esses tópicos, o pessoal vai
 resolvendo a instalação do Ubuntu Server 18.04 na máquina virtual para
 começar com os comandos na próxima semana.
+
+- [Multics](https://web.mit.edu/multics-history/)
+- [GNU](https://www.gnu.org/)
+- [UNIX](https://www.bell-labs.com/unix50/)
+- [Linux Foundation](https://www.linuxfoundation.org/)
+- [Kernel](https://www.kernel.org/)
+- [LPI](https://www.lpi.org/pt/)
