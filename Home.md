@@ -7,3 +7,7 @@ Escolha o item que deseja.
 - [Como instalo uma Máquina Virtual para poder usar esse Linux?](https://github.com/dorathoto/LinuxUnivesp/wiki/Instalando-M%C3%A1quinas-Virtuais-com-Ubuntu-Server)
 - [Instalando Ubuntu Server 18.04 LTS com VirtualBox e Vagrant (no Linux)](https://github.com/UnivespTeam/Linux/wiki/Instalando-Ubuntu-Server-18.04-LTS-com-VirtualBox-e-Vagrant-(no-Linux))
 - [O que é Máquina Virtual?](https://www.tecmundo.com.br/maquina-virtual/232-o-que-sao-maquinas-virtuais-.htm)
+
+---
+
+[Semana 1](https://github.com/UnivespTeam/Linux/wiki/Semana-1)
