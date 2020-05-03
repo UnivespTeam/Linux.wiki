@@ -20,6 +20,8 @@ Linux: Gnome, KDE, xfce, Cinnamon, etc.
 Está tudo na apostila do Luciano Siqueira, e também está tudo no Google, na
 Wikipédia, etc. É só procurar.
 
+https://lcnsqr.com/curso-linux-essentials
+
 Enquanto a gente pesquisa e conversa sobre esses tópicos, o pessoal vai
 resolvendo a instalação do Ubuntu Server 18.04 na máquina virtual para
 começar com os comandos na próxima semana.
