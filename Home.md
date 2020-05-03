@@ -9,5 +9,6 @@ Escolha o item que deseja.
 - [O que é Máquina Virtual?](https://www.tecmundo.com.br/maquina-virtual/232-o-que-sao-maquinas-virtuais-.htm)
 
 ---
+## Planificação semanal:
 
 [Semana 1](https://github.com/UnivespTeam/Linux/wiki/Semana-1)
