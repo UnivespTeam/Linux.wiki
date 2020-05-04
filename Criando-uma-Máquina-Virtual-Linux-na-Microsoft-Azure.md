@@ -7,28 +7,24 @@ __PuTTy é um software de emulação de terminal grátis e de código livre. Sup
 2. O programa PuTTy instalado em seu computador disponivel neste  link .https://www.putty.org ,                           
    Tutorial de instalação:https://www.youtube.com/watch?v=RWRa-LxzUqA 
 
-***
-## 1. Obtendo uma Assinatura na Microsoft Azure 
-***
+# 1. Obtendo uma Assinatura na Microsoft Azure 
 
 Com sua conta Microsoft criada acesse https://azure.microsoft.com/pt-br/ e clique em "inicio Gratuito"
 
 ![](https://lh3.googleusercontent.com/LokMm2E-PTpxEFgiO2EVRSIBM_NXXDupon_amlsBaHWgr9HU-zjzqHGQYQ1-CkkJxvECEATILFpKKxvz8ZCojhOfhQNbIYUjr7MLLXVSQOLRcoi1hBQs2PnZ451pGp-TpRIOBtNyMCfvxkN6cQTbCXoebjeFUtnyxaShdS3hQIpWDafepN5l9rcattpEFxoMr2wNwW5PHcVEJyfFV7Qs6BwIKQWc3hmOKHk9M317Hs87dsfGOv3M5KTNq1ncKd1wjMO4kcwqj6vvSS1yFzmhSFsw9H0BWvu4oDY43LMJ9f3LY8CJG9bmqnFnfDWRewaW5XE6FcJH0_AwF4CZJ-Mu8IAYx2PZYFQ0wpcvvLSQ26V9dw0ZyUdxZ4LpUkuvbsi95MRXH5Abw4La9vKNuS-d3icnYqdh-Vc8ajULjoSVuyKKZrfdnR0_97MBOmK65DdMfnT6TE50ohK3doKAH_9Kfd02jVwKtVvix0u31LGNF-bGhKkWH7qJaQSDQ34MiF52sy3iUb9pjYIa-vp9PKVnKmcz5AQx0Zgsqw7GNmPdQkINPghxa6xPyXtDALmqkTrnhEYuV8iqb0OPYlHLhpFumWhfNdKuA7RueEHlp4KdVAThpipG53IVe-Eu5P79-GLU9tGAK-qB_sJcNJbsMiCElfV9O9vA9KxrvMbpMWmf0jwKC6xjIAm7DBVBeTXTqQ=w655-h319-no)
 
-***
 ![](https://lh3.googleusercontent.com/beoL6er_G0W0rmtnR9RjKfedQMi7gm2N0_HD8wCzOb5-C-KmgxjQx5jA81Hbl8GrF4bu1-Voznh3RJGGp7HEg-nL25DGLbW9Glpcr5rhjg1ZJNQCiyeNnd_oWm_dCd3UGEQROYPa7GZH4Bw5Dn7fha3we1NWe-L09ZjRsbpmC-Dec5Up-xczTxM621cZyDFwnM4ISHxVCQI2rS7jy9ekXyqyI2KrmzbrwWf9Z_2Vj4AqcYC8Dy9JimABYaxbffz7-1S8z9LdeUEJkIOuez4bpL0ajjdPGGyAHgh796a04LabpwbFRvtMcgVw0dd-nCFIj5DPfIS1p3LzcmTemLvv67kh74KfL78a8xyYqktcymsUEI8k8Ls6Q4QXSxNoq4BT3MWvAxqBX--OZUk6G0YipiaG69zKiwMuYmNsaVYQzwE9Fagt1KKyciYdqEO7RtJgQ7fgNThxwO7SzzZHnoQp27xezAGAI8vN3HOkxcpVYyMQgRUa9vhaWsYvq_H1oOeF0970_d6JWRXi2fvj8_zBpF6gCysJR5e9fM5aowrjKkm3G1eovSBS5gSjz1lchs78QgL2jYs_5k_oV4TCtG8yXBtj7_IA-QMoXj0JUAZoGoTWMpPA6amr5zYOmOXdkFAeWa_AD4LIncoGQ7plc384h-iM5DPVu7FKXkpWW5oPyGKBY2iyoyyxNydnKAIpfA=w924-h402-no)
 
-***
 Voce será direcionado para uma tela de inscrição onde terá que informar seus dados pessoais e de cartão de crédito . Se você nunca usou o Azure antes , receberá um bônus em  R$ 900 reais para utilizar os serviços na nuvem , descontando assim desse bônus por trinta dias , após esse período a plataforma usará seu cartão de crédito como cobrança, caso tenha algum serviço ativo , senão , não haverá nenhuma cobrança. No meu caso eu já havia passado do período de gratuidade e já tinha acesso a plataforma . Para mais dúvidas siga esse tutorial:
 https://www.youtube.com/watch?v=4hfBby2evGg
 
 ![](https://lh3.googleusercontent.com/ZENbYGYMGLivedoNWVFAhQ_M19u9eU-QgAk22NrVcPDSInoPVkTigiyRCISybIvnOPK2Bfdp_juUvlaghp5lU4aWWm3owwbojsJ7mApAohZeSYdTgLTDgFXKNZ_Su3tP8dR9oNytQQRTTAQPQSr3rXllD_4pqFX09ENxTO_eI-9pN2iJGuINvRhObsGH7d69JVrkQ8z_RuyVoeBkINNflJhYfCdDBxEelOaVpwa0uThpJMe9VljpbINZbhfZi57Kn58PRTnwmDLjNRmDL9KaZLrLO2XfFy2loS_wdsJwIvK6_3nUoIyvcwQ6kGOgiS4m1aAbkNXUJjyrEcfuJ1xKsxVwUYyKb5ZewPcNYWUyzl23N6dv6X-fNGdKAGd6YKoINdr_XOD9rd4OndRwGcqeWRRQ3bfJexuZYoyodQkRdq8VYB5SKZpJm5qGMiOFYaE-5pSpNBNDA-_zDxYqemYg6zBwaScm2_2Bv6qUkhw5QZYFUHxM6PZMnfv3cwrrhbQg4ivQmkOEsTLGmCpKl7A8-Lekfn3oqHOqIPVVwJupCvjp7Smr3B84b9mJ7J9kRAZNW3g7yPrkfydVoTUTk0Zo6Y6vG-J_966kJmDkKY54uJiHdeVxLGS9aEhWhwRlCJYZ50qMKkUI-6EF8kqE5xSVyvrnbFJVYLPOf0vyXMaHMxi2R6Ogq5TSPYZ3UM-UvQ=w844-h482-no)
 
-***
 Ao entrar na Plataforma podemos ver nossa Subscription( Assinatura ) e o nosso painel.
 
 ![](https://lh3.googleusercontent.com/YMzlrMEIbuIEPkWNHM0YFic7FshT2cMLQQFEcwuuHzEW_x_94KH03BgVdLQzTAFiNCyD3gyCRt-Myi2aJhq32bYmx_zhQmdImkG-CEBsM5dr6q_0a1JkR497RIp4zgRMiJmcguWJk7HGP_sIaxUtrp9e7z_YhFy_fQpthpMGYFtJDqjCt-PNYCYZj6ZTQBMv4vhHbWxQn54xBQuTbTEZu3Xs5eXJqvJDDySBZ89xbRbS4BLgH7yU9y8SEomVha_KfsiQrCWWvqfcbPQ2hcMZFB27IWGTjtP2fqQKX2Frggu1nxfICInQEc0wiYVsHMD3Is4ttzPAN9G7RTaYXnTsEBrmn8X4Z0VujK0Wwn5O5dijVPyZ2xqjiUl63zLGehnBwMeI0C8fWtzCPNKA8lM45ARbc4lZXaYRhk60zNy72JwQx-bCvV05-3ARtSncCqkcL8ZWwa3ZKkYlfOuO8jVirSiNTzi1rslWSzOIo0_NjWKjEcPiplJOXZaa_8IuIVxqvA8jwu5PI7Ja9oAU_cyOuuVGXQvxNTJkeW2x0nwHIjOjxXcJvexsW4Ou5RiRBlwRTJxy5g2AYgJT8E0feBd67qJiyzzjXbiNee9rA4bOBR8htZDGwDXj5usBVN6Zbx5GlAjDOHB5RkkfUAtbK6wKdRYZqegbT8wb3uBpML-VczK-fa0rc_ww1aDxvRRddw=w1307-h336-no)
-***
+
+
 ## 2. Criando uma Máquina Virtual 
 ***
 Trabalharemos com o nosso painel em Inglês , mas é possível realizar a mudança para português clicando em cima do seu avatar , perto do seu e-mail no canto superior direito. 
