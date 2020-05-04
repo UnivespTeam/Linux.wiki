@@ -1,4 +1,4 @@
-``## Vamos criar uma Máquina Virtual  Ubuntu Server 18.4 LTS na Nuvem da Microsoft (Azure),  para ser acessado remoto via SSH usando PuTTy.
+ # Vamos criar uma Máquina Virtual  Ubuntu Server 18.4 LTS na Nuvem da Microsoft (Azure),  para ser acessado remoto via SSH usando PuTTy.
 
 __PuTTy é um software de emulação de terminal grátis e de código livre. Suporta SSH, destinado a suportar o acesso remoto a servidores__
  
