@@ -10,4 +10,7 @@ __PuTTy é um software de emulação de terminal grátis e de código livre. Sup
 
 ***
 Com sua conta Microsoft criada acesse https://azure.microsoft.com/pt-br/ e clique em "inicio Gratuito"
+![](https://photos.google.com/u/1/album/AF1QipO1naJ4HVMpiJfxUAb4VvYVGwv5iVeDndHahbBb/photo/AF1QipMpm2dJndzxUGJgIEdAlR0rcwfVWSU8kCTPI0se)
+
+
 
