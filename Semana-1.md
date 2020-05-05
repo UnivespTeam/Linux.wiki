@@ -1,6 +1,8 @@
 Essa semana os tópicos são teóricos, mas importantes para criar uma base
 de entendimento sobre os sistemas Linux.
 
+[Versão PDF](https://github.com/UnivespTeam/Linux/blob/master/Grupo%20estudos%20Linux%20-%20Semana%201.pdf)
+
 Você precisa pesquisar e entender o melhor possível os seguintes tópicos:
 
 - Origens do Linux: Multics, Unix, Minix e Projeto GNU;
