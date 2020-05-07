@@ -156,7 +156,7 @@ Digite `sudo su` para ter acesso Root a máquina.
 ***
 # 4-Opções da Máquina Virtual.
 
-Para "Parar" a máquina clicaremos em "Stop" , para reinicializar em "Restart", para inicializar clicaremos em "Play, Para destruir uma máquina clicaremos em "Delete". Após uma máquina ser deletada , o Resource Group estará ativo e alguns serviços associado a ele, então recomendo ir até "Resource Group " e deletar o grupo de recursos que foi criado para essa máquina.
+Para "Parar" a máquina clicaremos em "Stop" , para reinicializar em "Restart", para inicializar clicaremos em "Play, Para destruir uma máquina clicaremos em "Delete". Após uma máquina ser deletada , o Resource Group estará ativo e alguns serviços associado a ele, então recomendo ir até "Resource Group " e deletar o grupo de recursos que foi criado para essa máquina, quando não precisar mais fazer uso dela.
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(76).png?raw=true)
 ***
