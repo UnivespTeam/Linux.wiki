@@ -79,6 +79,10 @@ Para parar um container em execução utilizamos o seguinte comando:
 
 `docker stop id_do_container`
 
+Para remover um container utilize o comando:  
+
+`docker rm ID_OU_NOME_DA_IMAGEM`
+
 Os comandos acima podem ser igualmente utilizados através da interface do Docker Desktop caso você não esteja familiarizado com linha de comando.
 
 Estes são os passos necessários para iniciar com o Docker.  
