@@ -131,7 +131,7 @@ Acessamos o menu iniciar do Windows e procuraremos pelo aplicativo Putty.
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(80).png?raw=true)
 ***
-Ao Abrir , em Session coloremos o caminho que copiamos anteriormente em "Host name" e clicaremos em "Open" .
+Ao Abrir , em Session colocaremos o caminho que copiamos anteriormente em "Host Name" e clicaremos em "Open" .
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(81).png?raw=true)
 ***
