@@ -166,7 +166,7 @@ Iremos deletar nosso grupo de recursos para que não haja cobranças indevidas.
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_103918_portal.azure.com.png?raw=true)
 ***
-Clique sobre o Resource Group criado e clique até "Delete Resource Group" 
+Clique sobre o Resource Group criado e clique em "Delete Resource Group" 
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104557_portal.azure.com.png?raw=true)
 ***
