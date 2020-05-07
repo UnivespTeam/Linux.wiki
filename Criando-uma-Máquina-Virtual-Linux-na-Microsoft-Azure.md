@@ -13,15 +13,7 @@ Com sua conta Microsoft criada acesse https://azure.microsoft.com/pt-br/ e cliqu
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(49).png?raw=true)
 
-
-
-
-
-
-
-
-
-![](https://lh3.googleusercontent.com/beoL6er_G0W0rmtnR9RjKfedQMi7gm2N0_HD8wCzOb5-C-KmgxjQx5jA81Hbl8GrF4bu1-Voznh3RJGGp7HEg-nL25DGLbW9Glpcr5rhjg1ZJNQCiyeNnd_oWm_dCd3UGEQROYPa7GZH4Bw5Dn7fha3we1NWe-L09ZjRsbpmC-Dec5Up-xczTxM621cZyDFwnM4ISHxVCQI2rS7jy9ekXyqyI2KrmzbrwWf9Z_2Vj4AqcYC8Dy9JimABYaxbffz7-1S8z9LdeUEJkIOuez4bpL0ajjdPGGyAHgh796a04LabpwbFRvtMcgVw0dd-nCFIj5DPfIS1p3LzcmTemLvv67kh74KfL78a8xyYqktcymsUEI8k8Ls6Q4QXSxNoq4BT3MWvAxqBX--OZUk6G0YipiaG69zKiwMuYmNsaVYQzwE9Fagt1KKyciYdqEO7RtJgQ7fgNThxwO7SzzZHnoQp27xezAGAI8vN3HOkxcpVYyMQgRUa9vhaWsYvq_H1oOeF0970_d6JWRXi2fvj8_zBpF6gCysJR5e9fM5aowrjKkm3G1eovSBS5gSjz1lchs78QgL2jYs_5k_oV4TCtG8yXBtj7_IA-QMoXj0JUAZoGoTWMpPA6amr5zYOmOXdkFAeWa_AD4LIncoGQ7plc384h-iM5DPVu7FKXkpWW5oPyGKBY2iyoyyxNydnKAIpfA=w924-h402-no)
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(50).png?raw=true)
 
 Voce será direcionado para uma tela de inscrição onde terá que informar seus dados pessoais e de cartão de crédito . Se você nunca usou o Azure antes , receberá um bônus em  R$ 900 reais para utilizar os serviços na nuvem , descontando assim desse bônus por trinta dias , após esse período a plataforma usará seu cartão de crédito como cobrança, caso tenha algum serviço ativo , senão , não haverá nenhuma cobrança. No meu caso eu já havia passado do período de gratuidade e já tinha acesso a plataforma . Para mais dúvidas siga esse tutorial:
 https://www.youtube.com/watch?v=4hfBby2evGg
