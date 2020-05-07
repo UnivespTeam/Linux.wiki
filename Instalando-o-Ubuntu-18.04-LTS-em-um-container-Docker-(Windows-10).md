@@ -51,6 +51,10 @@ Verificamos que ele não encontra uma imagem local para hello-world, então faz 
 
 Rode comando: `docker images` para verificar as imagens instaladas em seu sistema.
 
+Para remover uma imagem utilize o comando:  
+
+`docker rmi ID_DA_IMAGEM`
+
 # Passo 3: Instalando o Ubuntu 18.04 LTS 
 
 Podemos instalar a versão mais atual do Ubuntu rodando o comando com a tag latest implícita:  
