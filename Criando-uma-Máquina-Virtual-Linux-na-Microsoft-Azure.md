@@ -34,7 +34,7 @@ Digite "Virtual Machines" ou clique na no menu da esquerda e acesse a opção "V
 ***
 Clique em "Add" , para adicionar uma nova Maquina Virtual
 
-![](https://lh3.googleusercontent.com/4sdAZdeFyVwpxbIelHHT8F58WIHKsj6Up19DYaySQVRml7uRtnsdbJPssGc6w4t3J39B-1W8FUFTHwWs5KUgLF2Bi8K5z-K8QfKwyHsByVsCKDGzz_E7UxX1n0k6AxI2iwXYd541pQ9xCMIBBuhA-Q-PREnT2PHwexGdhwbz5U1MEeMuq-a0y106701Hp3NBnbgHkZJhEY8XhwAuSzP-Uzrr7Xu2TiK1iCGqjfOWt_WVWRN61HBNnqRR3g2hEnleMUE017q-GEv2c912LuIgiAiDyGe69RNAFaD4uY7S9wFU7npRYy9SgxslCbnSJYHAbk4uMhkYX51jG04wVmZOAiJOPGAdZTYnOadAZdmwGgzQSeKKgIA7HlKMMjdrg31QsFDXp6qjuEWshpc8WuZ5Z88KqCtw_NxnaxCRWzEarpiVyDxNeUJ5tCvzJP_RQnLBhQeTt8CZtZ-f6o6XzDIg3WKt3r9QUWl16fL4yBDfn7oINoWsW8fr0M-aJ7mtlm6tuLCSc9moGpfYEGU6bVTm-fm7Ax-AEVQp918kKsnEpxn7cRVTyZtQEk664E8mjpz4ppXJBDrJMaBnIwIAt2k0LAgdoWYcTnIJx8pjGabEsUtP9gJQfizKkb9U7MSCcFEZiwu6UP6ud5QT8oZOTepYxCt6SIbv4KHqyTCYCPhPSF2nYGzf6wwdMfpjz_aAog=w1015-h627-no)
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(54).png?raw=true)
 ***
 Então estaremos no nosso painel de criação.Clique em "Create New" , para criar um novo "Resource Group" , que é onde nossa maquina virtual ficará alocada dentro da Azure.
 
