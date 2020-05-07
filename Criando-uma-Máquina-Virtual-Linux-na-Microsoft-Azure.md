@@ -30,7 +30,7 @@ Trabalharemos com o nosso painel em Inglês , mas é possível realizar a mudan�
 Digite "Virtual Machines" ou clique na no menu da esquerda e acesse a opção "Virtual Machines".
 
 
-![](https://lh3.googleusercontent.com/zMtONdRbFoUlcEY9Pcq-htqWheqRIdV_BhNK52UiDnHThEGaSw6bdzC4_1iBm4gnhrZkNFFR_sX71IGYPW6zXJMtA53OKxUAktzFxvzOW91QXqxgIOqYmmdoFUJFl5avzoC6e4M08hd15BS6PbsKva6NIrwUL3bFoCTwZyW0gMx3lJWMNUWyYreV6-x1N-u1YRyATj3fGPraYOjCdVr1Hc_lsIfb2t54AiOzn7CdMEHlo89e0Ljsq77NpWnS8wdniTxq5jlDuiy4feIVJChHXhw47COg1XcPHG8YIMu49A5Y5HsNiITXwtg5PEvcAxgnucpCEmVr7N2lDjnle4Sj5IKpWbdD9lYAevTtPlz6RvU7CL-GbXrOwLZx8pNfhMHrFvScoiegJfI-72p7Wb3325QRDcQ4EMbLxS7SFzP4C-9q_fsD5Rc97QcANEZnLe7I2X1zcPfNiau9oi-Q2PgjdwFprm3XlzQ2XaW_t0mDB1BVO6Iq1bfJg_C52iCEMUvJ1ls712vMuzvszTC5aOUzjTr2SHcC3EqsuBA3C-U6f5I7aTlecZQYt2f4UZlOArDM2im62mLuN1xqXTT1z6NvilRdoOOo6n5clsrOW7Lj33C4z7tZQFDC00Ecl4tc4sLkxsBTprHgW3dHHzTzihQUIxlzG0VYZgmzQYqd15Gk9oWlEOFqM3DyaE8rrNE7vA=w1061-h658-no)
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(53).png?raw=true)
 ***
 Clique em "Add" , para adicionar uma nova Maquina Virtual
 
