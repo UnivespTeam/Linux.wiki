@@ -18,12 +18,11 @@ Com sua conta Microsoft criada acesse https://azure.microsoft.com/pt-br/ e cliqu
 Voce será direcionado para uma tela de inscrição onde terá que informar seus dados pessoais e de cartão de crédito . Se você nunca usou o Azure antes , receberá um bônus em  R$ 900 reais para utilizar os serviços na nuvem , descontando assim desse bônus por trinta dias , após esse período a plataforma usará seu cartão de crédito como cobrança, caso tenha algum serviço ativo , senão , não haverá nenhuma cobrança. No meu caso eu já havia passado do período de gratuidade e já tinha acesso a plataforma . Para mais dúvidas siga esse tutorial:
 https://www.youtube.com/watch?v=4hfBby2evGg
 
-![](https://lh3.googleusercontent.com/ZENbYGYMGLivedoNWVFAhQ_M19u9eU-QgAk22NrVcPDSInoPVkTigiyRCISybIvnOPK2Bfdp_juUvlaghp5lU4aWWm3owwbojsJ7mApAohZeSYdTgLTDgFXKNZ_Su3tP8dR9oNytQQRTTAQPQSr3rXllD_4pqFX09ENxTO_eI-9pN2iJGuINvRhObsGH7d69JVrkQ8z_RuyVoeBkINNflJhYfCdDBxEelOaVpwa0uThpJMe9VljpbINZbhfZi57Kn58PRTnwmDLjNRmDL9KaZLrLO2XfFy2loS_wdsJwIvK6_3nUoIyvcwQ6kGOgiS4m1aAbkNXUJjyrEcfuJ1xKsxVwUYyKb5ZewPcNYWUyzl23N6dv6X-fNGdKAGd6YKoINdr_XOD9rd4OndRwGcqeWRRQ3bfJexuZYoyodQkRdq8VYB5SKZpJm5qGMiOFYaE-5pSpNBNDA-_zDxYqemYg6zBwaScm2_2Bv6qUkhw5QZYFUHxM6PZMnfv3cwrrhbQg4ivQmkOEsTLGmCpKl7A8-Lekfn3oqHOqIPVVwJupCvjp7Smr3B84b9mJ7J9kRAZNW3g7yPrkfydVoTUTk0Zo6Y6vG-J_966kJmDkKY54uJiHdeVxLGS9aEhWhwRlCJYZ50qMKkUI-6EF8kqE5xSVyvrnbFJVYLPOf0vyXMaHMxi2R6Ogq5TSPYZ3UM-UvQ=w844-h482-no)
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(51).png?raw=true)
 
 Ao entrar na Plataforma podemos ver nossa Subscription( Assinatura ) e o nosso painel.
 
-![](https://lh3.googleusercontent.com/YMzlrMEIbuIEPkWNHM0YFic7FshT2cMLQQFEcwuuHzEW_x_94KH03BgVdLQzTAFiNCyD3gyCRt-Myi2aJhq32bYmx_zhQmdImkG-CEBsM5dr6q_0a1JkR497RIp4zgRMiJmcguWJk7HGP_sIaxUtrp9e7z_YhFy_fQpthpMGYFtJDqjCt-PNYCYZj6ZTQBMv4vhHbWxQn54xBQuTbTEZu3Xs5eXJqvJDDySBZ89xbRbS4BLgH7yU9y8SEomVha_KfsiQrCWWvqfcbPQ2hcMZFB27IWGTjtP2fqQKX2Frggu1nxfICInQEc0wiYVsHMD3Is4ttzPAN9G7RTaYXnTsEBrmn8X4Z0VujK0Wwn5O5dijVPyZ2xqjiUl63zLGehnBwMeI0C8fWtzCPNKA8lM45ARbc4lZXaYRhk60zNy72JwQx-bCvV05-3ARtSncCqkcL8ZWwa3ZKkYlfOuO8jVirSiNTzi1rslWSzOIo0_NjWKjEcPiplJOXZaa_8IuIVxqvA8jwu5PI7Ja9oAU_cyOuuVGXQvxNTJkeW2x0nwHIjOjxXcJvexsW4Ou5RiRBlwRTJxy5g2AYgJT8E0feBd67qJiyzzjXbiNee9rA4bOBR8htZDGwDXj5usBVN6Zbx5GlAjDOHB5RkkfUAtbK6wKdRYZqegbT8wb3uBpML-VczK-fa0rc_ww1aDxvRRddw=w1307-h336-no)
-
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(52).png?raw=true)
 
 ## 2. Criando uma Máquina Virtual 
 ***
