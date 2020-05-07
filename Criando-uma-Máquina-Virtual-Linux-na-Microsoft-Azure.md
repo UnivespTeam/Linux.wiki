@@ -159,8 +159,8 @@ Digite `sudo su` para ter acesso Root a máquina.
 Para "Parar" a máquina clicaremos em "Stop" , para reinicializar em "Restart", para inicializar clicaremos em "Play, Para destruir uma máquina clicaremos em "Delete". Após uma máquina ser deletada , o Resource Group estará ativo e alguns serviços associado a ele, então recomendo ir até "Resource Group " e deletar o grupo de recursos que foi criado para essa máquina.
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(76).png?raw=true)
-
-5-Deletando o Resource Group
+***
+# 5-Deletando o Resource Group
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_103918_portal.azure.com.png?raw=true)
 
@@ -169,7 +169,12 @@ Para "Parar" a máquina clicaremos em "Stop" , para reinicializar em "Restart", 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104649_portal.azure.com.png?raw=true)
 
 
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104919_portal.azure.com.png?raw=true)
 
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_105350_portal.azure.com.png?raw=true)
 
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_105449_portal.azure.com.png?raw=true)
 
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_110336_portal.azure.com.png?raw=true)
 
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_110410_portal.azure.com.png?raw=true)
