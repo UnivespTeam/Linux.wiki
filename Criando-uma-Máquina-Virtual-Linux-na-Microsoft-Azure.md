@@ -60,3 +60,26 @@ Agora por padrão  escolheremos  "no infrastructure rendundancy required" e a im
 ***
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(61).png?raw=true)
 ***
+Agora criaremos um usuário e uma senha de acesso em "Administrator Account" e em "Inbound port Rules" selecionaremos "Allow selected Ports" e escolheremos SSH(22) como nossa porta de acesso a maquina Linux.
+
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(62).png?raw=true)
+***
+No próximo passo escolheremos nosso Disco.Deixaremos todas as outras opções como padrão e só mudaremos o tipo de disco , mas você pode experimentar qualquer um ao seu gosto. Lembrando que a Primeira Opção  Standard HDD é um disco magnético, as outras duas opções são  Standard SSD e Premium SSD , consequentemente são mais caras que o HDD.
+
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(63).png?raw=true)
+
+***
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(64).png?raw=true)
+
+***
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(65).png?raw=true)
+
+***
+Seguiremos os outros passos clicando em "Next" e deixando as opções como padrão na plataforma.
+
+![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(66).png?raw=true)
+***
+![]https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(67).png?raw=true
+***
+![]https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(68).png?raw=true
+
