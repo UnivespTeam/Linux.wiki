@@ -162,19 +162,31 @@ Para "Parar" a máquina clicaremos em "Stop" , para reinicializar em "Restart", 
 ***
 # 5-Deletando o Resource Group
 
+Iremos deletar nosso grupo de recursos para que não haja cobranças indevidas. 
+
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_103918_portal.azure.com.png?raw=true)
 
+Clique sobre o Resource Group criado e clique até "Delete Resource Group" 
+
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104557_portal.azure.com.png?raw=true)
+
+
+Ele pedirá para digitar o nome do Resource Group. Clique em "Delete"
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104649_portal.azure.com.png?raw=true)
 
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_104919_portal.azure.com.png?raw=true)
 
+O processo de exclusão se iniciará.
+
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_105350_portal.azure.com.png?raw=true)
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_105449_portal.azure.com.png?raw=true)
 
+Podemos ver que o processo foi finalizado com êxito. 
+
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_110336_portal.azure.com.png?raw=true)
+
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Opera%20Instant%C3%A2neo_2020-05-07_110410_portal.azure.com.png?raw=true)
