@@ -139,7 +139,7 @@ Então o terminal será inicializado e uma caixa de mensagem aparecerá , clique
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(82).png?raw=true)
 ***
-Nesse momento ele pededirá nossa senha que definimos para a Maquiná , digite a senha , ela não aparecerá , mas se digitar corretamente e clicar em Enter , voce irá obtter acesso a maquina na nuvem da azure
+Nesse momento ele pedirá nossa senha que definimos para a máquina , digite a senha , ela não aparecerá , mas se digitar corretamente e clicar em Enter , você irá obter acesso a máquina na nuvem da azure
 
 ![](https://github.com/UnivespTeam/Linux/blob/master/Screenshots/Captura%20de%20Tela%20(83).png?raw=true)
 
