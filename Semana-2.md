@@ -24,4 +24,5 @@ Luciano Siqueira. Mas, é recomendado você fazer uma pesquisa no Google para
 aprofundar e compreender melhor os conceitos e começar a fazer as suas práticas na
 máquina virtual.
 
-[http://www.inf.ufpr.br/cursos/ci055/artigos_linux_veteranos/gbbs14.pdf](http://www.inf.ufpr.br/cursos/ci055/artigos_linux_veteranos/gbbs14.pdf)
+- [Slides palestra FLISOL](https://github.com/UnivespTeam/Linux/blob/master/FLISOL_Terminal_Linux.pdf)
+- [Artigo sobre o Bash, UFPR](http://www.inf.ufpr.br/cursos/ci055/artigos_linux_veteranos/gbbs14.pdf)
