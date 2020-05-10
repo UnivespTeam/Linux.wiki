@@ -16,7 +16,7 @@ pesquisar e estudar sobre:
 - O comando export;
 - O PATH;
 - Substituição de comandos;
-- Englobamentos, expansão glolou “globbing”;
+- Englobamentos, expansão ou “globbing”;
 - Comandos sequenciais.
 
 Esses conteúdos estão todos de forma muito resumida no tópico 2.1 da apostila do
