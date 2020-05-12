@@ -19,7 +19,7 @@ pesquisar e estudar sobre:
 - Englobamentos, expansão ou “globbing”;
 - Comandos sequenciais.
 
-Esses conteúdos estão todos de forma muito resumida no tópico 2.1 da apostila do
+Esses conteúdos estão todos de forma muito resumida no tópico 2.1 [link](https://lcnsqr.com/curso-linux-essentials/topico-2-localizar-se-num-sistema-linux) da apostila do
 Luciano Siqueira. Mas, é recomendado você fazer uma pesquisa no Google para
 aprofundar e compreender melhor os conceitos e começar a fazer as suas práticas na
 máquina virtual.
