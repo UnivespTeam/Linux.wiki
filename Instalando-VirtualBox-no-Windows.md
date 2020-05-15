@@ -15,4 +15,4 @@ Para criar a VM no virtualBox por enquanto utilize essa pagina de ajuda
 
 
 quando a maquina der o boot utilize o nosso passo a passo de instalação do Ubuntu Server
-[https://github.com/dorathoto/LinuxUnivesp/wiki/Instalando-o-Ubuntu](https://github.com/dorathoto/LinuxUnivesp/wiki/Instalando-o-Ubuntu)
+[https://github.com/UnivespTeam/Linux/wiki/Instalando-o-Ubuntu](https://github.com/UnivespTeam/Linux/wiki/Instalando-o-Ubuntu)
