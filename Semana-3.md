@@ -7,7 +7,7 @@ Você vai estudar sobre os seguintes comandos:
 - `type` e `file`
 - `uname`, `date`, `cal`, `uptime`, `lsb_release`, `hostname`
 - `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
-- `free`
+- `free`, `dmidecode`
 - `du` e `df`
 
 Como sempre, leia o tópico 2.2 da apostila do Luciano Siqueira, e procure informação de várias fontes sobre os comandos e suas opções mais úteis.
