@@ -4,6 +4,8 @@ Essa semana vai estar focada em obter informações sobre o nosso sistema, tanto
 - Comandos `whatis`, `whereis` e `which`
 - Comandos `uname`, `date`, `cal`, `uptime`
 - Comandos `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
+- Comando `free`,
+- Comandos `du` e `df`
 
 Como sempre, leia o tópico 2.2 da apostila do Luciano Siqueira, e procura informação de várias fontes sobre os comandos e suas opções mais úteis.
 
