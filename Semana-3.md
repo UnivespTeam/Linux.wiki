@@ -2,6 +2,7 @@ Essa semana vai estar focada em obter informações sobre o nosso sistema, tanto
 
 - Comandos `man`, `info` e opção `--help`
 - Comandos `whatis`, `whereis` e `which`
+- Comandos `type` e `file`
 - Comandos `uname`, `date`, `cal`, `uptime`
 - Comandos `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
 - Comando `free`,
