@@ -1,13 +1,15 @@
-Essa semana vai estar focada em obter informações sobre o nosso sistema, tanto a nível de hardware como de software.
+Essa semana estará focada em obter informações sobre o nosso sistema, tanto a nível de hardware como de software.
 
-- Comandos `man`, `info` e opção `--help`
-- Comandos `whatis`, `whereis` e `which`
-- Comandos `type` e `file`
-- Comandos `uname`, `date`, `cal`, `uptime`
-- Comandos `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
-- Comando `free`,
-- Comandos `du` e `df`
+Você vai estudar sobre os seguintes comandos:
 
-Como sempre, leia o tópico 2.2 da apostila do Luciano Siqueira, e procura informação de várias fontes sobre os comandos e suas opções mais úteis.
+- `man`, `info` e opção `--help`
+- `whatis`, `whereis` e `which`
+- `type` e `file`
+- `uname`, `date`, `cal`, `uptime`
+- `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
+- `free`
+- `du` e `df`
 
-Pratique muito no terminal, única forma de fixar. O terminal não é intuitivo como as interfaces gráficas, por tanto, repetição é chave.
+Como sempre, leia o tópico 2.2 da apostila do Luciano Siqueira, e procure informação de várias fontes sobre os comandos e suas opções mais úteis.
+
+Pratique muito no terminal, única forma de fixar. O terminal não é intuitivo que nem as interfaces gráficas, por tanto, repetição é a chave do sucesso.
