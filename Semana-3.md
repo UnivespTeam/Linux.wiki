@@ -6,7 +6,7 @@ Você vai estudar sobre os seguintes comandos:
 - `whatis`, `whereis` e `which`
 - `type` e `file`
 - `uname`, `date`, `cal`, `uptime`, `lsb_release`, `hostname`
-- `who` e `last`
+- `w`, `who` e `last`
 - `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
 - `free`, `dmidecode`
 - `du` e `df`
