@@ -10,4 +10,6 @@ Escolha o item que deseja.
 ---
 ## Planificação semanal:
 
-[Semana 1](https://github.com/UnivespTeam/Linux/wiki/Semana-1)
+- [Semana 1](https://github.com/UnivespTeam/Linux/wiki/Semana-1)
+- [Semana 2](https://github.com/UnivespTeam/Linux/wiki/Semana-2)
+- [Semana 3](https://github.com/UnivespTeam/Linux/wiki/Semana-3)
