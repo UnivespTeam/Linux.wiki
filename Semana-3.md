@@ -5,7 +5,7 @@ Você vai estudar sobre os seguintes comandos:
 - `man`, `info` e opção `--help`
 - `whatis`, `whereis` e `which`
 - `type` e `file`
-- `uname`, `date`, `cal`, `uptime`
+- `uname`, `date`, `cal`, `uptime`, `lsb_release`
 - `lsusb`, `lscpu`, `lspci`, `lsblk`, `lshw`
 - `free`
 - `du` e `df`
