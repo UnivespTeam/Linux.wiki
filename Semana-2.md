@@ -1,6 +1,7 @@
 # SEMANA 2 – Grupo estudos Linux Univesp
 
-[Versão PDF](https://github.com/UnivespTeam/Linux/blob/master/Grupo%20estudos%20Linux%20-%20Semana%202.pdf)
+- [Versão PDF](https://github.com/UnivespTeam/Linux/blob/master/Grupo%20estudos%20Linux%20-%20Semana%202.pdf)
+- [Autoavaliação](https://docs.google.com/forms/d/e/1FAIpQLSf3fjvuLJJafuYwiKrEKoyQZSSjTCtibAwdSO9UiB8nIa_sWA/viewform?usp=sf_link)
 
 Essa semana iniciamos os primeiros passos na linha de comandos do Linux. Você irá
 pesquisar e estudar sobre:
