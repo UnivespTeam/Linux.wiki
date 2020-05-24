@@ -1,5 +1,7 @@
 Essa semana estará focada em obter informações sobre o nosso sistema, tanto a nível de hardware como de software.
 
+- [Autoavaliação](https://docs.google.com/forms/d/e/1FAIpQLScC22QAItLBMdIFFjpEkKlMbmZ3p9ewdOdrRTQ5EOzzJyv-mw/viewform?usp=sf_link)
+
 Você vai estudar sobre os seguintes comandos:
 
 - `man`, `info` e opção `--help`
