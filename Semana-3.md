@@ -13,7 +13,7 @@ Você vai estudar sobre os seguintes comandos:
 - `free`, `dmidecode`
 - `du` e `df`
 
-Como sempre, leia o tópico 2.2 da apostila do Luciano Siqueira, e procure informação de várias fontes sobre os comandos e suas opções mais úteis.
+Como sempre, leia o tópico 2.2 da [apostila do Luciano Siqueira](https://github.com/UnivespTeam/Linux/blob/master/LinuxEssentials.pdf), e procure informação de várias fontes sobre os comandos e suas opções mais úteis.
 
 Pratique muito no terminal, única forma de fixar. O terminal não é intuitivo que nem as interfaces gráficas, por tanto, repetição é a chave do sucesso.
 
