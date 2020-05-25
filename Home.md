@@ -13,4 +13,4 @@ Escolha o item que deseja.
 - [Semana 1](https://github.com/UnivespTeam/Linux/wiki/Semana-1)
 - [Semana 2](https://github.com/UnivespTeam/Linux/wiki/Semana-2)
 - [Semana 3](https://github.com/UnivespTeam/Linux/wiki/Semana-3)
-- [Semana 3](https://github.com/UnivespTeam/Linux/wiki/Semana-4)
+- [Semana 4](https://github.com/UnivespTeam/Linux/wiki/Semana-4)
