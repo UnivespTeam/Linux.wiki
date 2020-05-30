@@ -1,5 +1,7 @@
 Essa semana focamos na hierarquia de arquivos nos sistemas Linux. Esse tópico é da maior importância e tudo que vier depende dele, é bom dedicar um tempinho. O material de base é o tópico 2.3 da [apostila do Luciano Siqueira](https://github.com/UnivespTeam/Linux/blob/master/LinuxEssentials.pdf), mas, nem tudo você vai achar nessa fonte. Linux é pesquisa!
 
+[Autoavaliação](https://forms.gle/Tn4yQb8czUKThtT36)
+
 O que você vai apreender:
 
 - Árvore de arquivos e diretórios
