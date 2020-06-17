@@ -48,4 +48,4 @@ No menu a esquerda clique em Iniciar para ligar a VM, e também depois clique em
 OBS: Você poderá ter uma VM ligada e não estar conectada nela (visualmente)
 
 
-Agora que conseguiu, veja o passo-a-passo da instalação do Ubuntu, [clique aqui](https://github.com/dorathoto/LinuxUnivesp/wiki/Instalando-o-Ubuntu)
+Agora que conseguiu, veja o passo-a-passo da instalação do Ubuntu, [clique aqui](https://github.com/UnivespTeam/Linux/wiki/Instalando-o-Ubuntu)
